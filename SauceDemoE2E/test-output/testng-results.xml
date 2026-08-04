@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Browser launched successfully]]>
+    </line>
+    <line>
+      <![CDATA[User successfully login]]>
+    </line>
+    <line>
+      <![CDATA[Browser launched successfully]]>
+    </line>
+    <line>
+      <![CDATA[User successfully login]]>
+    </line>
+    <line>
+      <![CDATA[Sorting the price high to low successfully]]>
+    </line>
+    <line>
+      <![CDATA[Browser launched successfully]]>
+    </line>
+    <line>
+      <![CDATA[User successfully login]]>
+    </line>
+    <line>
+      <![CDATA[Sorting the price high to low successfully]]>
+    </line>
+    <line>
+      <![CDATA[Added the product to cart successfully]]>
+    </line>
+    <line>
+      <![CDATA[Verify the product is added to cart successfully]]>
+    </line>
+    <line>
+      <![CDATA[Clicking on checkout successfully]]>
+    </line>
+    <line>
+      <![CDATA[Browser launched successfully]]>
+    </line>
+    <line>
+      <![CDATA[User successfully login]]>
+    </line>
+    <line>
+      <![CDATA[Sorting the price high to low successfully]]>
+    </line>
+    <line>
+      <![CDATA[Added the product to cart successfully]]>
+    </line>
+    <line>
+      <![CDATA[Verify the product is added to cart successfully]]>
+    </line>
+    <line>
+      <![CDATA[Clicking on checkout successfully]]>
+    </line>
+    <line>
+      <![CDATA[Clicking on checkout successfully]]>
+    </line>
+    <line>
+      <![CDATA[Test Case Pass]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-08-04T17:03:23 IST" name="SmokeSuite" finished-at="2026-08-04T17:03:55 IST" duration-ms="32403">
+    <groups>
+    </groups>
+    <test started-at="2026-08-04T17:03:23 IST" name="Test" finished-at="2026-08-04T17:03:55 IST" duration-ms="32403">
+      <class name="com.automation.SauceDemoAutomation.TC3_AddtoCart1stProdcutAndRemove">
+        <test-method is-config="true" signature="luanchBrowser(java.lang.String)[pri:0, instance:com.automation.SauceDemoAutomation.TC3_AddtoCart1stProdcutAndRemove@45c7e403]" started-at="2026-08-04T17:03:39 IST" name="luanchBrowser" finished-at="2026-08-04T17:03:41 IST" duration-ms="1935" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- luanchBrowser -->
+        <test-method signature="AddtoCartAndRemove()[pri:0, instance:com.automation.SauceDemoAutomation.TC3_AddtoCart1stProdcutAndRemove@45c7e403]" started-at="2026-08-04T17:03:41 IST" name="AddtoCartAndRemove" finished-at="2026-08-04T17:03:42 IST" duration-ms="1359" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser launched successfully]]>
+            </line>
+            <line>
+              <![CDATA[User successfully login]]>
+            </line>
+            <line>
+              <![CDATA[Sorting the price high to low successfully]]>
+            </line>
+            <line>
+              <![CDATA[Added the product to cart successfully]]>
+            </line>
+            <line>
+              <![CDATA[Verify the product is added to cart successfully]]>
+            </line>
+            <line>
+              <![CDATA[Clicking on checkout successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- AddtoCartAndRemove -->
+        <test-method is-config="true" signature="quiteBrowser()[pri:0, instance:com.automation.SauceDemoAutomation.TC3_AddtoCart1stProdcutAndRemove@45c7e403]" started-at="2026-08-04T17:03:42 IST" name="quiteBrowser" finished-at="2026-08-04T17:03:47 IST" duration-ms="4915" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quiteBrowser -->
+      </class> <!-- com.automation.SauceDemoAutomation.TC3_AddtoCart1stProdcutAndRemove -->
+      <class name="com.automation.SauceDemoAutomation.TC4_CheckoutScreen">
+        <test-method is-config="true" signature="luanchBrowser(java.lang.String)[pri:0, instance:com.automation.SauceDemoAutomation.TC4_CheckoutScreen@2925bf5b]" started-at="2026-08-04T17:03:47 IST" name="luanchBrowser" finished-at="2026-08-04T17:03:49 IST" duration-ms="2071" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- luanchBrowser -->
+        <test-method signature="AddtoCartAndRemove()[pri:0, instance:com.automation.SauceDemoAutomation.TC4_CheckoutScreen@2925bf5b]" started-at="2026-08-04T17:03:49 IST" name="AddtoCartAndRemove" finished-at="2026-08-04T17:03:51 IST" duration-ms="1935" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser launched successfully]]>
+            </line>
+            <line>
+              <![CDATA[User successfully login]]>
+            </line>
+            <line>
+              <![CDATA[Sorting the price high to low successfully]]>
+            </line>
+            <line>
+              <![CDATA[Added the product to cart successfully]]>
+            </line>
+            <line>
+              <![CDATA[Verify the product is added to cart successfully]]>
+            </line>
+            <line>
+              <![CDATA[Clicking on checkout successfully]]>
+            </line>
+            <line>
+              <![CDATA[Clicking on checkout successfully]]>
+            </line>
+            <line>
+              <![CDATA[Test Case Pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- AddtoCartAndRemove -->
+        <test-method is-config="true" signature="quiteBrowser()[pri:0, instance:com.automation.SauceDemoAutomation.TC4_CheckoutScreen@2925bf5b]" started-at="2026-08-04T17:03:51 IST" name="quiteBrowser" finished-at="2026-08-04T17:03:55 IST" duration-ms="4333" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quiteBrowser -->
+      </class> <!-- com.automation.SauceDemoAutomation.TC4_CheckoutScreen -->
+      <class name="com.automation.SauceDemoAutomation.TC2_SortProductsAndAddCart">
+        <test-method is-config="true" signature="luanchBrowser(java.lang.String)[pri:0, instance:com.automation.SauceDemoAutomation.TC2_SortProductsAndAddCart@b3ca52e]" started-at="2026-08-04T17:03:31 IST" name="luanchBrowser" finished-at="2026-08-04T17:03:33 IST" duration-ms="1976" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- luanchBrowser -->
+        <test-method signature="SortProductsAndAddCart()[pri:0, instance:com.automation.SauceDemoAutomation.TC2_SortProductsAndAddCart@b3ca52e]" started-at="2026-08-04T17:03:33 IST" name="SortProductsAndAddCart" finished-at="2026-08-04T17:03:34 IST" duration-ms="926" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser launched successfully]]>
+            </line>
+            <line>
+              <![CDATA[User successfully login]]>
+            </line>
+            <line>
+              <![CDATA[Sorting the price high to low successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- SortProductsAndAddCart -->
+        <test-method is-config="true" signature="quiteBrowser()[pri:0, instance:com.automation.SauceDemoAutomation.TC2_SortProductsAndAddCart@b3ca52e]" started-at="2026-08-04T17:03:34 IST" name="quiteBrowser" finished-at="2026-08-04T17:03:39 IST" duration-ms="4474" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quiteBrowser -->
+      </class> <!-- com.automation.SauceDemoAutomation.TC2_SortProductsAndAddCart -->
+      <class name="com.automation.SauceDemoAutomation.TC1_LoginToSwagLabs">
+        <test-method is-config="true" signature="luanchBrowser(java.lang.String)[pri:0, instance:com.automation.SauceDemoAutomation.TC1_LoginToSwagLabs@1573f9fc]" started-at="2026-08-04T17:03:23 IST" name="luanchBrowser" finished-at="2026-08-04T17:03:27 IST" duration-ms="4285" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- luanchBrowser -->
+        <test-method signature="login()[pri:0, instance:com.automation.SauceDemoAutomation.TC1_LoginToSwagLabs@1573f9fc]" started-at="2026-08-04T17:03:27 IST" name="login" finished-at="2026-08-04T17:03:28 IST" duration-ms="740" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser launched successfully]]>
+            </line>
+            <line>
+              <![CDATA[User successfully login]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="quiteBrowser()[pri:0, instance:com.automation.SauceDemoAutomation.TC1_LoginToSwagLabs@1573f9fc]" started-at="2026-08-04T17:03:28 IST" name="quiteBrowser" finished-at="2026-08-04T17:03:31 IST" duration-ms="3326" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quiteBrowser -->
+      </class> <!-- com.automation.SauceDemoAutomation.TC1_LoginToSwagLabs -->
+    </test> <!-- Test -->
+  </suite> <!-- SmokeSuite -->
+</testng-results>
