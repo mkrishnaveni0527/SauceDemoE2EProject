@@ -17,10 +17,15 @@ public class BaseTest extends ListenerLogic{
 	{
 
 	EdgeOptions options = new EdgeOptions();
+	 options.addArguments("--headless=new");
+     options.addArguments("--disable-gpu");
+     options.addArguments("--window-size=1920,1080");
+     options.addArguments("--no-sandbox");
+     options.addArguments("--disable-dev-shm-usage");
+
 		driver=new EdgeDriver(options);
 		WebDriverWait wait=new WebDriverWait(driver, Duration.ofSeconds(10));
 		driver.get("https://www.saucedemo.com/");
-		driver.manage().window().maximize();
 		 wait.until(ExpectedConditions.urlContains("https://www.saucedemo.com/"));
 
 	}
