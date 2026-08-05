@@ -16,10 +16,7 @@ public class BaseTest extends ListenerLogic{
 	public void luanchBrowser(String browser) throws InterruptedException
 	{
 
-	EdgeOptions options=new EdgeOptions();
-	options.addArguments("--remote-allow-origins=*");
-	options.addArguments("--user-data=dir=c:\\AutomationEdgeProfile");
-	
+	EdgeOptions options = new EdgeOptions();
 		driver=new EdgeDriver(options);
 		WebDriverWait wait=new WebDriverWait(driver, Duration.ofSeconds(10));
 		driver.get("https://www.saucedemo.com/");
